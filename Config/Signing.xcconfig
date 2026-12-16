@@ -1,0 +1,8 @@
+// Signs for this Mac only, so anyone can build without a developer account.
+// To use your own certificate, put these lines in Config/Local.xcconfig (ignored by git):
+//   DEVELOPMENT_TEAM = YOURTEAMID
+//   CODE_SIGN_IDENTITY = Apple Development
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+#include? "Local.xcconfig"

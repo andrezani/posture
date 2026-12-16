@@ -1,0 +1,51 @@
+name: PostureTracker
+options:
+  bundleIdPrefix: dev.andrea
+  deploymentTarget:
+    macOS: "14.0"
+packages:
+  PostureKit:
+    path: .
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    ENABLE_HARDENED_RUNTIME: YES
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 0.1.0
+targets:
+  Posture:
+    type: application
+    platform: macOS
+    sources: [App]
+    configFiles:
+      Debug: Config/Signing.xcconfig
+      Release: Config/Signing.xcconfig
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.andrea.Posture
+        CODE_SIGN_ENTITLEMENTS: Config/App.entitlements
+        ENABLE_APP_SANDBOX: NO
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.healthcare-fitness
+    info:
+      path: Config/App-Info.plist
+      properties:
+        CFBundleDisplayName: Posture
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSUIElement: true
+        NSCameraUsageDescription: Posture watches your head and shoulders to notice when you slouch. Frames are analysed on this Mac and never saved or sent anywhere.
+        NSAppleEventsUsageDescription: Posture pauses Spotify or Music when you walk away, and plays it again when you are back.
+        NSMotionUsageDescription: Posture reads head tilt from your AirPods to notice when your head drops forward.
+    dependencies:
+      - package: PostureKit
+        product: PostureCore
+schemes:
+  Posture:
+    build:
+      targets:
+        Posture: all
+    run:
+      config: Debug
+    archive:
+      config: Release

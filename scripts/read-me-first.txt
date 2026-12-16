@@ -1,0 +1,50 @@
+POSTURE
+A menu bar app that notices when you slouch and nudges you.
+It uses your Mac's camera and, if you have them, your AirPods.
+Needs macOS 14 or later.
+
+INSTALL
+
+1. Drag Posture into your Applications folder and open it.
+2. macOS will say it cannot check the app. That is expected: it is not
+   from the App Store. Click Done.
+3. Open System Settings > Privacy & Security, scroll down, and click
+   "Open Anyway" next to Posture. Confirm with your password.
+4. Allow the camera. If you wear AirPods, also allow Motion when asked.
+5. Sit the way you want to sit and press Calibrate. Hold still for 4 seconds.
+
+After that it lives in the menu bar (a small seated figure).
+
+GOOD TO KNOW
+
+- Camera frames are analysed on your Mac and never saved or sent anywhere.
+- The camera light stays on while it tracks. Pause it from the panel to turn it off.
+- Settings are behind the gear: sensitivity, sounds, stand-up reminder, launch at login.
+
+--------------------------------------------------------------------
+
+POSTURE (français)
+Une app de barre de menus qui remarque quand tu t'affaisses et te le signale.
+Elle utilise la caméra du Mac et, si tu en as, tes AirPods.
+Nécessite macOS 14 ou plus récent.
+
+INSTALLATION
+
+1. Glisse Posture dans le dossier Applications et ouvre-la.
+2. macOS dira qu'il ne peut pas vérifier l'app. C'est normal : elle ne vient
+   pas de l'App Store. Clique sur Terminé.
+3. Ouvre Réglages Système > Confidentialité et sécurité, descends, et clique
+   sur « Ouvrir quand même » à côté de Posture. Confirme avec ton mot de passe.
+4. Autorise la caméra. Si tu portes des AirPods, autorise aussi Mouvement.
+5. Assieds-toi comme tu veux être assis et clique sur Calibrate.
+   Reste immobile 4 secondes.
+
+Ensuite l'app reste dans la barre de menus (un petit personnage assis).
+
+À SAVOIR
+
+- Les images de la caméra sont analysées sur ton Mac, jamais enregistrées ni envoyées.
+- Le voyant de la caméra reste allumé pendant le suivi. Mets en pause depuis
+  le panneau pour l'éteindre.
+- Les réglages sont derrière l'engrenage : sensibilité, sons, rappel pour se
+  lever, ouverture à la connexion.
